@@ -191,7 +191,7 @@ Farmers can use this data to optimize **water usage and crop yield**.
 
 Possible upgrades include:
 
-* Cloud integration using **ThingSpeak / Firebase**
+* Cloud integration using **Vercel / Supabase**
 * Mobile app monitoring
 * SMS alerts for extreme conditions
 * Soil moisture sensors
