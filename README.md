@@ -1,8 +1,3 @@
-A solar-powered IoT sensor sitting quietly in a farm field is a beautiful little piece of engineering. It’s basically a tiny environmental scientist that never sleeps—measuring temperature and humidity while sipping energy from the sun. That’s the spirit behind your project.
-
-Below is a **clean, professional README** suitable for GitHub or project submission.
-
----
 
 # 🌱 Solar Powered IoT Temperature & Humidity Monitoring System for Agriculture
 
